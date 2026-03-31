@@ -4,3 +4,4 @@ router bgp 100
  router-id 1.1.1.1
 
  first mpls change
+ second mpls change
